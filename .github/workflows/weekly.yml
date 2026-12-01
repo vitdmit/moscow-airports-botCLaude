@@ -1,18 +1,8 @@
-name: Недельный дашборд по вылетам (без рассылки)
+name: Недельный дашборд по вылетам (рассылка по крону)
 
-# Собирает PDF за отчётную неделю из data/ops_daily и кладёт артефактом
-# в прогон. К API не обращается, расход запросов нулевой.
-#
-# ПИСЬМО ОТСЮДА НЕ УХОДИТ. Решение Виталия от 11.09.2026: заказчикам нужен
-# дашборд с разбором, а разбор пишет Клод. Actions текст не пишет, там нет
-# ИИ. Боевой маршрут теперь такой:
-#   вторник 10:00 МСК -> задача Cowork поднимает сессию Клода
-#   -> сессия клонирует этот репозиторий, считает факты (WEEK_FACTS)
-#   -> Клод пишет разбор, собирает PDF (WEEK_ANALYSIS)
-#   -> файл приходит Виталию, он рассылает заказчикам сам.
-#
-# Этот workflow остаётся запасным вариантом: собрать тот же дашборд
-# шаблонным текстом, если вторничная задача упала.
+# Запускает cron-job.org по вторникам в 10:00 МСК. Собирает PDF за прошлую
+# неделю из data/ops_daily с шаблонным текстом (без разбора Claude) и
+# отправляет письмом. К AeroDataBox не обращается.
 #
 # Вход week_end: воскресенье отчётной недели, YYYY-MM-DD. Пусто = последняя
 # неделя, у которой есть все семь сводок.
@@ -73,3 +63,18 @@ jobs:
             /tmp/weekly_*.pdf
             /tmp/weekly_facts.json
           retention-days: 30
+
+      - name: Отправить письмо
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: ${{ secrets.SMTP_HOST }}
+          server_port: ${{ secrets.SMTP_PORT }}
+          secure: true
+          username: ${{ secrets.SMTP_USER }}
+          password: ${{ secrets.SMTP_PASSWORD }}
+          from: Отчёт по вылетам <${{ secrets.SMTP_USER }}>
+          # Пока только себе. Остальных получателей дописать через запятую.
+          to: vdmitriev@gkvinegret.ru
+          subject: ${{ steps.wk.outputs.subject }}
+          html_body: file:///tmp/weekly_body.html
+          attachments: ${{ steps.wk.outputs.pdf }}
