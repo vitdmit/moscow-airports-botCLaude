@@ -73,8 +73,8 @@ jobs:
           username: ${{ secrets.SMTP_USER }}
           password: ${{ secrets.SMTP_PASSWORD }}
           from: Отчёт по вылетам <${{ secrets.SMTP_USER }}>
-          # Пока только себе. Остальных получателей дописать через запятую.
-          to: vdmitriev@gkvinegret.ru
+          # Те же получатели, что в daily.yml. Через запятую, без пробелов.
+          to: vdmitriev@gkvinegret.ru,rahmetov@gkvinegret.ru,kkashirina@gkvinegret.ru,apan@gkvinegret.ru,ffilippov@gkvinegret.ru,erumyantseva@gkvinegret.ru
           subject: ${{ steps.wk.outputs.subject }}
           html_body: file:///tmp/weekly_body.html
           attachments: ${{ steps.wk.outputs.pdf }}
