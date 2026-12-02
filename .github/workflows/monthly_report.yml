@@ -1,0 +1,59 @@
+name: Месячный отчёт (Excel — гейты и прилёты)
+
+# Раз в месяц, 3-го числа, собирает один Excel: загрузка гейтов у точек, весь
+# аэропорт, прилёты. Только данные бота. Кладёт файл в data/reports/ и
+# прикладывает как артефакт. Вручную: Run workflow, при желании указать месяц.
+
+on:
+  schedule:
+    - cron: "0 7 3 * *"
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Месяц YYYY-MM (пусто = прошлый месяц)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install pandas openpyxl pyarrow
+
+      - name: Build report
+        run: |
+          set -eo pipefail
+          ARGS=()
+          if [ -n "${{ github.event.inputs.month }}" ]; then
+            ARGS+=(--month "${{ github.event.inputs.month }}")
+          fi
+          python -m src.monthly_report "${ARGS[@]}" | tee report_output.txt
+          OUT=$(sed -n 's/^Готово: //p' report_output.txt)
+          test -f "$OUT"
+          echo "REPORT_PATH=$OUT" >> "$GITHUB_ENV"
+
+      - name: Upload report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-report
+          path: ${{ env.REPORT_PATH }}
+
+      - name: Commit report to repo
+        run: |
+          set -eo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- "$REPORT_PATH"
+          git commit -m "report: месячный Excel (гейты и прилёты) $(date -u +'%Y-%m-%d')" \
+            || { echo "нет изменений"; exit 0; }
+          for i in 1 2 3; do git push && break || (git pull --rebase && sleep 3); done
