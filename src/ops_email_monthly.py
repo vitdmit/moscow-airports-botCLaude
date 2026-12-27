@@ -292,6 +292,10 @@ def build(y: int, m: int) -> tuple[str, str]:
         parts.append('<p class="note">Без распознанной зоны %s рейсов: они входят в итог по '
                      "аэропортам, но не в таблицы по зонам.</p>" % fmt_int(unknown))
 
+    from src.checkin_section import section
+    parts.append(section(date(y, m, 1), date(y, m, dim), date(py, pm, 1), date(py, pm, pdim),
+                         prev_name.capitalize()))
+
     cp = fmt_pct(tot["cpct"])
     dp = fmt_pct(tot["dpct"])
     subject = ("Месячный отчет по задержкам и отменам, %s %d: запланировано %s, отменено %s (%s), задержано от часа %s"
