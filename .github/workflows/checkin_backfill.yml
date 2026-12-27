@@ -1,0 +1,53 @@
+name: Стойки регистрации Внуково, добор истории
+
+# Ручной прогон. Только Внуково, до 3 запросов AeroDataBox на сутки.
+# Пишет data/checkin/<дата>.csv, отчёты и data/daily не трогает.
+# Каждый день стойки сохраняет штатный сбор (daily.yml), без новых запросов.
+
+on:
+  workflow_dispatch:
+    inputs:
+      from_date:
+        description: "С даты YYYY-MM-DD"
+        required: true
+        default: ""
+      to_date:
+        description: "По дату YYYY-MM-DD включительно"
+        required: true
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: airports-write
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+      - run: pip install -r requirements.txt
+      - name: Добор
+        env:
+          AERODATABOX_KEY: ${{ secrets.AERODATABOX_KEY }}
+          FROM_DATE: ${{ github.event.inputs.from_date }}
+          TO_DATE: ${{ github.event.inputs.to_date }}
+        run: python -m src.checkin "$FROM_DATE" "$TO_DATE"
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d data/checkin ]; then git add data/checkin; fi
+          git add data/aerodatabox_usage.json
+          git diff --cached --quiet && exit 0
+          git commit -m "checkin: стойки регистрации Внуково, добор истории"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
+          exit 1
