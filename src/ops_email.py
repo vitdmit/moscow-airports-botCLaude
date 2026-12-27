@@ -14,7 +14,7 @@ from __future__ import annotations
 import csv
 import os
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 
 from src.ops_report import FIELDS, OPS_DIR, SCHEMA, load_days
 from src.utils import get_logger
@@ -186,6 +186,10 @@ def build(day: date) -> tuple[str, str, str]:
     for (ap, z, t), r in sorted(by_full.items()):
         rows_out.append((place(ap, z, t), r, b_full.get((ap, z, t)), False))
     parts.append(table(rows_out, b_total, "Зона и терминал", ndays))
+
+    from src.checkin_section import section
+    parts.append(section(day, day, day - timedelta(days=30), day - timedelta(days=1),
+                         "Среднее<br>за {n} дн."))
 
     body = "".join(parts)
     csv_path = "/tmp/ops_%s.csv" % day.isoformat()
