@@ -1,0 +1,141 @@
+﻿date,scheduled_time,actual_time,number,airline,destination,destination_iata,zone,gate,status,desks_raw,desk_from,desk_to,block,blocks,aircraft
+2026-12-25,00:25,01:18,FZ 952,flydubai,Dubai,DXB,МВЛ,29,Departed,115,115,115,C,C,Boeing 737 MAX 8
+2026-12-25,00:35,01:26,TK 410,Turkish,Istanbul,IST,МВЛ,"20A,20A",Departed,90,90,90,B,B,Airbus A321
+2026-12-25,00:40,01:07,J2 810,AZAL Azerbaijan,Baku,GYD,МВЛ,23,Departed,91-92,91,92,C,C,Boeing 787-8
+2026-12-25,01:00,02:49,HY 606,Uzbekistan,Samarkand,SKD,МВЛ,25,Departed,60,60,60,A,A,Airbus A320
+2026-12-25,01:10,01:53,UT 355,UTAir,Grozny,GRV,ВВЛ,10,Departed,61,61,61,A,A,Boeing 737-500
+2026-12-25,02:05,02:31,TK 412,Turkish,Istanbul,IST,МВЛ,22,Departed,82,82,82,B,B,Airbus A330-200
+2026-12-25,02:40,04:25,TK 422,Turkish,Istanbul,IST,МВЛ,"20A,20A",Departed,87,87,87,B,B,Airbus A321
+2026-12-25,02:50,03:48,3F 3324,FlyOne Armenia,Yerevan,EVN,МВЛ,26,Departed,107,107,107,C,C,Airbus A320
+2026-12-25,02:50,03:23,VF 276,AJet,Istanbul,SAW,МВЛ,21,Departed,5153,51,53,A,A,Boeing 737 MAX 8
+2026-12-25,03:10,03:36,PC 387,Pegasus,Istanbul,SAW,МВЛ,24,Departed,116121,116,121,D,D,Airbus A321 NEO
+2026-12-25,04:10,04:32,PC 1521,Pegasus,İzmir,ADB,МВЛ,21,Departed,116,116,116,D,D,Airbus A320 (Sharklets)
+2026-12-25,04:10,04:54,PC 1577,Pegasus,Antalya,AYT,МВЛ,22,Departed,116,116,116,D,D,Airbus A321 (Sharklets)
+2026-12-25,05:00,05:15,RT 203,UVT Aero,Tobolsk,RMZ,ВВЛ,11A,Departed,103,103,103,C,C,Bombardier CRJ200
+2026-12-25,05:30,06:30,VF 588,AJet,Ankara,ESB,МВЛ,23,Departed,60,60,60,A,A,Boeing 737-800
+2026-12-25,06:15,07:22,VF 278,AJet,Istanbul,SAW,МВЛ,24,Departed,51,51,51,A,A,Boeing 737-800
+2026-12-25,06:20,07:11,TK 408,Turkish,Istanbul,IST,МВЛ,"21A,21A",Departed,8287,82,87,B,B,Airbus A321
+2026-12-25,07:00,07:47,DP 201,Pobeda,Saint-Petersburg,LED,ВВЛ,14A,Departed,127C,127,127,D,D,Boeing 737-800
+2026-12-25,07:00,07:46,DP 465,Pobeda,Ulyanovsk,ULV,ВВЛ,12A,Departed,127C,127,127,D,D,Boeing 737-800
+2026-12-25,07:00,07:59,DP 839,Pobeda,Antalya,AYT,МВЛ,19A,Departed,"130,130-131",130,131,D,D,Boeing 737-800
+2026-12-25,07:00,08:14,DP 991,Pobeda,Jebel Ali,DWC,?,25,Departed,"130,130-131",130,131,D,D,Boeing 737-800
+2026-12-25,07:00,07:39,DP 995,Pobeda,Istanbul,IST,МВЛ,24A,Departed,"130,130-131",130,131,D,D,Boeing 737-800
+2026-12-25,07:10,08:16,DP 157,Pobeda,Krasnodar,KRR,ВВЛ,13A,Departed,127C,127,127,D,D,Boeing 737-800
+2026-12-25,07:10,07:53,DP 855,Pobeda,Gyumri,LWN,МВЛ,23A,Departed,120-121,120,121,D,D,Boeing 737-800
+2026-12-25,07:35,08:47,UT 757,UTAir,Sharm el Sheikh,SSH,МВЛ,20,Departed,61,61,61,A,A,Boeing 737
+2026-12-25,07:40,08:37,UT 715,UTAir,Jebel Ali,DWC,?,18,Departed,"91,91-96",91,96,C,C,Boeing 767
+2026-12-25,07:50,08:26,FZ 970,flydubai,Dubai,DXB,МВЛ,30,Departed,112,112,112,C,C,Boeing 737 MAX 8
+2026-12-25,07:55,09:10,TK 420,Turkish,Istanbul,IST,МВЛ,22,Departed,85,85,85,B,B,Airbus A330-300
+2026-12-25,08:00,08:39,A4 7037,Azimuth,Pskov,PKV,ВВЛ,11A,Departed,103,103,103,C,C,Sukhoi Superjet 100-95
+2026-12-25,08:00,08:58,FV 6170,Rossiya,Saint-Petersburg,LED,ВВЛ,11,Departed,80,80,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,08:05,08:52,7R 193,RusLine,Tambov,TBW,ВВЛ,10A,Departed,103,103,103,C,C,Bombardier CRJ200
+2026-12-25,08:05,08:54,DP 111,Pobeda,Sochi,AER,ВВЛ,15A,Departed,124,124,124,D,D,Boeing 737-800
+2026-12-25,08:10,08:56,UT 333,UTAir,Naryan Mar,NNM,ВВЛ,12,Departed,61,61,61,A,A,Boeing 737-500
+2026-12-25,08:20,09:13,NE 619,Nesma,Hurghada,HRG,МВЛ,27,Departed,97,97,97,C,C,Airbus A320
+2026-12-25,08:30,11:28,NE 605,Nesma,Hurghada,HRG,МВЛ,20,Departed,100,100,100,C,C,Airbus A321 (Sharklets)
+2026-12-25,08:35,09:00,DP 835,Pobeda,Gazipaşa,GZP,МВЛ,23A,Departed,129135,129,135,D,D,Boeing 737-800
+2026-12-25,08:40,09:34,A4 7009,Azimuth,Tbilisi,TBS,МВЛ,18A,Departed,111,111,111,C,C,Sukhoi Superjet 100-95
+2026-12-25,08:50,09:23,DP 793,Pobeda,Jebel Ali,DWC,?,19A,Departed,129,129,129,D,D,Boeing 737-800
+2026-12-25,09:05,10:44,HY 9628,Uzbekistan,Fergana,FEG,МВЛ,23,Departed,51-52,51,52,A,A,Airbus A320 NEO
+2026-12-25,09:15,09:48,B2 982,Belavia,Minsk,MSQ,МВЛ,29,Departed,101,101,101,C,C,Embraer 195
+2026-12-25,09:20,10:36,3F 3322,FlyOne Armenia,Yerevan,EVN,МВЛ,30,Departed,116,116,116,D,D,Airbus A321
+2026-12-25,09:25,09:55,DP 753,Pobeda,Abu Dhabi,AUH,МВЛ,25A,Departed,129,129,129,D,D,Boeing 737-800
+2026-12-25,09:30,10:06,FV 6052,Rossiya,Saint-Petersburg,LED,ВВЛ,08,Departed,80,80,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,09:30,10:40,HY 9626,Uzbekistan,Nukus,NCU,МВЛ,26,Departed,51-52,51,52,A,A,Airbus A320
+2026-12-25,09:40,10:10,A4 7053,Azimuth,Batumi,BUS,МВЛ,28,Canceled,103,103,103,C,C,Sukhoi Superjet 100-95
+2026-12-25,09:40,10:53,UT 801,UTAir,Dushanbe,DYU,МВЛ,24,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,09:50,10:32,HY 9920,Uzbekistan,Namangan,NMA,МВЛ,25,Departed,51,51,51,A,A,Airbus A320 NEO
+2026-12-25,09:50,11:03,UT 745,UTAir,Baku,GYD,МВЛ,19,Departed,"61,61-73",61,73,A,AB,Boeing 737-800
+2026-12-25,10:00,10:34,UT 463,UTAir,Tyumen,TJM,ВВЛ,11,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,10:05,10:20,ВГ 2391,Vologda Air Company,Vologda,VGD,ВВЛ,10A,Departed,103,103,103,C,C,Yak 40
+2026-12-25,10:10,11:23,DV 1006,SCAT,Almaty,ALA,МВЛ,22,Departed,138140,138,140,D,D,Boeing 737 MAX 8
+2026-12-25,10:10,10:49,UT 809,UTAir,Samarkand,SKD,МВЛ,21,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,10:20,11:05,UT 267,UTAir,Sochi,AER,ВВЛ,14,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,10:30,11:43,FV 6004,Rossiya,Saint-Petersburg,LED,ВВЛ,09,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,10:40,13:58,DP 729,Pobeda,Fergana,FEG,МВЛ,26A,Departed,128,128,128,D,D,Boeing 737-800
+2026-12-25,10:40,10:40,KA 556,Cathay Dragon,Osh,OSS,МВЛ,,Canceled,,,,,,Airbus A320
+2026-12-25,10:50,11:41,UT 595,UTAir,Syktyvkar,SCW,ВВЛ,10,Departed,61,61,61,A,A,Boeing 737-500
+2026-12-25,11:15,11:50,A9 935,Georgian,Tbilisi,TBS,МВЛ,29,Departed,105,105,105,C,C,Boeing 737-800
+2026-12-25,11:15,12:05,UT 295,UTAir,Surgut,SGC,ВВЛ,16,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,11:20,11:48,DP 155,Pobeda,Krasnodar,KRR,ВВЛ,12A,Departed,124128,124,128,D,D,Boeing 737-800
+2026-12-25,11:20,12:19,DP 187,Pobeda,Makhachkala,MCX,ВВЛ,14A,Departed,124128,124,128,D,D,Boeing 737-800
+2026-12-25,11:20,12:12,UT 351,UTAir,Khanty-Mansiysk,HMA,ВВЛ,17,Departed,61,61,61,A,A,Boeing 737-500
+2026-12-25,11:30,12:15,FV 6006,Rossiya,Saint-Petersburg,LED,ВВЛ,08,Departed,80,80,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,11:30,12:25,J2 5829,AZAL Azerbaijan,Ganja,,МВЛ,27,Departed,91,91,91,C,C,Airbus A319
+2026-12-25,12:30,12:58,FV 6008,Rossiya,Saint-Petersburg,LED,ВВЛ,10,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,12:35,13:42,DV 1010,SCAT,Astana,NQZ,МВЛ,24,Departed,140,140,140,D,D,Boeing 737 MAX 8
+2026-12-25,13:00,23:36,UT 373,UTAir,Mineralnyye Vody,MRV,ВВЛ,14,Departed,"61,61-64",61,64,A,A,Boeing 737-800
+2026-12-25,13:15,13:54,UT 445,UTAir,Kogalym,KGP,ВВЛ,12,Departed,61,61,61,A,A,Boeing 737-500
+2026-12-25,13:30,14:04,FV 6010,Rossiya,Saint-Petersburg,LED,ВВЛ,08,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,14:00,14:27,TK 414,Turkish,Istanbul,IST,МВЛ,22,Departed,"82,82-83",82,83,B,B,Airbus A330-300
+2026-12-25,14:30,15:13,A9 925,Georgian,Tbilisi,TBS,МВЛ,29,Departed,105,105,105,C,C,Boeing 737-800
+2026-12-25,14:30,14:53,DP 421,Pobeda,Samara,KUF,ВВЛ,15A,Departed,126128,126,128,D,D,Boeing 737-800
+2026-12-25,14:30,15:15,FV 6026,Rossiya,Saint-Petersburg,LED,ВВЛ,09,Departed,80,80,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,14:35,15:01,5G 510,Shirak Avia,Yerevan,EVN,МВЛ,18,Departed,59,59,59,A,A,Boeing 737-800
+2026-12-25,15:00,16:23,FZ 990,flydubai,Dubai,DXB,МВЛ,30,Departed,114-115,114,115,C,C,Boeing 737 MAX 8
+2026-12-25,15:20,15:39,PC 1581,Pegasus,Antalya,AYT,МВЛ,19,Departed,116119,116,119,D,D,Airbus A321 (Sharklets)
+2026-12-25,15:30,16:08,FV 6028,Rossiya,Saint-Petersburg,LED,ВВЛ,08,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,15:45,16:21,6R 544,Alrosa,Novosibirsk,OVB,ВВЛ,14,Departed,103,103,103,C,C,Boeing 737-800
+2026-12-25,15:45,15:45,KJD 204,Forces Aeriennes algeriennes,Boufarik,QFD,МВЛ,28A,GateClosed,,,,,,Cessna 130
+2026-12-25,15:45,16:36,UT 179,UTAir,Ukhta,UCT,ВВЛ,10,Departed,61,61,61,A,A,Boeing 737-500
+2026-12-25,16:00,16:34,FV 6024,Rossiya,Saint-Petersburg,LED,ВВЛ,09,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,16:00,16:00,KJD 702,Forces Aeriennes algeriennes,Boufarik,QFD,МВЛ,28A,Boarding,,,,,,IL-76
+2026-12-25,16:20,16:47,DP 967,Pobeda,Minsk,MSQ,МВЛ,23A,Departed,129,129,129,D,D,Boeing 737-800
+2026-12-25,16:40,17:06,DP 191,Pobeda,Makhachkala,MCX,ВВЛ,13A,Departed,127A,127,127,D,D,Boeing 737-800
+2026-12-25,17:00,17:52,FV 6032,Rossiya,Saint-Petersburg,LED,ВВЛ,08,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,17:05,18:02,DP 159,Pobeda,Krasnodar,KRR,ВВЛ,14A,Departed,127A,127,127,D,D,Boeing 737-800
+2026-12-25,17:15,18:05,A4 7071,Azimuth,Kutaisi,KUT,МВЛ,28,Departed,111,111,111,C,C,Sukhoi Superjet 100-95
+2026-12-25,17:15,17:32,B2 980,Belavia,Minsk,MSQ,МВЛ,29,Departed,92,92,92,C,C,Embraer 195
+2026-12-25,17:25,18:45,PC 389,Pegasus,Istanbul,SAW,МВЛ,20,Departed,116,116,116,D,D,Airbus A321 NEO
+2026-12-25,17:30,18:07,A4 7007,Azimuth,Tbilisi,TBS,МВЛ,27,Departed,108,108,108,C,C,Sukhoi Superjet 100-95
+2026-12-25,17:30,19:10,FV 6020,Rossiya,Saint-Petersburg,LED,ВВЛ,10,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,18:00,19:05,DV 1004,SCAT,Shymkent,CIT,МВЛ,24,Departed,140,140,140,D,D,Boeing 737 MAX 8
+2026-12-25,18:10,18:35,DP 263,Pobeda,Kaliningrad,KGD,ВВЛ,15A,Departed,121,121,121,D,D,Boeing 737-800
+2026-12-25,18:30,19:01,FV 6176,Rossiya,Saint-Petersburg,LED,ВВЛ,12,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,19:00,19:31,A4 7137,Azimuth,Pskov,PKV,ВВЛ,11,Departed,103105,103,105,C,C,Sukhoi Superjet 100-95
+2026-12-25,19:00,20:25,FV 6038,Rossiya,Saint-Petersburg,LED,ВВЛ,08,Departed,"79,79-80",79,80,B,B,Airbus A319
+2026-12-25,19:25,19:44,DP 485,Pobeda,Ulyanovsk,ULV,ВВЛ,12A,Departed,127A,127,127,D,D,Boeing 737-800
+2026-12-25,19:30,20:21,FV 6178,Rossiya,Saint-Petersburg,LED,ВВЛ,09,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,19:30,19:30,R3 488,Yakutia,Yakutsk,YKS,ВВЛ,13,Canceled,,,,,,Boeing 737-800
+2026-12-25,19:30,20:07,UT 357,UTAir,Samara,KUF,ВВЛ,16A,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,19:40,20:11,DP 475,Pobeda,Saratov,GSV,ВВЛ,16,Departed,127A,127,127,D,D,Boeing 737-800
+2026-12-25,19:40,20:27,DP 741,Pobeda,Tashkent,TAS,МВЛ,26A,Departed,132,132,132,D,D,Boeing 737-800
+2026-12-25,20:00,02:37,UT 399,UTAir,Grozny,GRV,ВВЛ,14,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,20:15,21:01,FZ 966,flydubai,Dubai,DXB,МВЛ,29,Departed,111115,111,115,C,C,Boeing 737 MAX 8
+2026-12-25,20:15,21:37,TK 416,Turkish,Istanbul,IST,МВЛ,22,Departed,82,82,82,B,B,Airbus A330-300
+2026-12-25,20:20,21:18,6R 598,Alrosa,Mirny,MJZ,ВВЛ,16A,Departed,103-104,103,104,C,C,Boeing 737-800
+2026-12-25,20:30,20:45,FV 6180,Rossiya,Saint-Petersburg,LED,ВВЛ,10,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,20:30,21:43,UT 453,UTAir,Tyumen,TJM,ВВЛ,12,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,20:35,20:47,DP 203,Pobeda,Saint-Petersburg,LED,ВВЛ,12A,Departed,127A,127,127,D,D,Boeing 737-800
+2026-12-25,20:45,22:02,FZ 988,flydubai,Dubai,DXB,МВЛ,30,Departed,111115,111,115,C,C,Boeing 737 MAX 8
+2026-12-25,20:50,21:58,HY 614,Uzbekistan,Tashkent,TAS,МВЛ,23,Departed,60,60,60,A,A,Airbus A321 NEO
+2026-12-25,20:50,21:23,UT 247,UTAir,Surgut,SGC,ВВЛ,15,Departed,67,67,67,A,A,Boeing 737-800
+2026-12-25,20:55,21:25,RT 304,UVT Aero,Bugulma,UUA,ВВЛ,10A,Departed,103-104,103,104,C,C,Bombardier CRJ200
+2026-12-25,21:00,21:26,DP 713,Pobeda,Samarkand,SKD,МВЛ,19A,Departed,129,129,129,D,D,Boeing 737-800
+2026-12-25,21:00,21:45,FV 6016,Rossiya,Saint-Petersburg,LED,ВВЛ,09,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,21:00,21:54,HY 9922,Uzbekistan,Andizhan,AZN,МВЛ,26,Departed,5154,51,54,A,A,Airbus A320
+2026-12-25,21:00,21:12,ВГ 2389,Vologda Air Company,Vologda,VGD,ВВЛ,11A,Departed,103,103,103,C,C,Yak 40
+2026-12-25,21:05,22:11,J2 812,AZAL Azerbaijan,Baku,GYD,МВЛ,27,Departed,91,91,91,C,C,Airbus A319
+2026-12-25,21:05,21:39,UT 571,UTAir,Krasnoyarsk,KJA,ВВЛ,17,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,21:10,22:06,UT 363,UTAir,Ufa,UFA,ВВЛ,11,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,21:35,22:16,HY 9908,Uzbekistan,Bukhara,BHK,МВЛ,25,Departed,"51,51-52",51,52,A,A,Airbus A320 NEO
+2026-12-25,21:40,22:13,DP 213,Pobeda,Saint-Petersburg,LED,ВВЛ,15A,Departed,124,124,124,D,D,Boeing 737-800
+2026-12-25,21:50,22:30,FZ 976,flydubai,Dubai,DXB,МВЛ,29,Departed,113115,113,115,C,C,Boeing 737 MAX 8
+2026-12-25,22:00,22:18,FV 6018,Rossiya,Saint-Petersburg,LED,ВВЛ,08,Departed,"79,79-80",79,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,22:00,22:25,UT 785,UTAir,Yerevan,EVN,МВЛ,20,Departed,61,61,61,A,A,Boeing 737-800
+2026-12-25,22:05,22:51,ZF 111,AZUR Air,Malé,MLE,МВЛ,18,Departed,101-102,101,102,C,C,Boeing 757-200
+2026-12-25,22:10,23:39,DV 1008,SCAT,Almaty,ALA,МВЛ,22,Departed,140,140,140,D,D,Boeing 737 MAX 8
+2026-12-25,22:20,01:26,HY 9616,Uzbekistan,Urgench,UGC,МВЛ,24,Departed,57,57,57,A,A,Airbus A320 NEO
+2026-12-25,22:25,23:45,DP 743,Pobeda,Osh,OSS,МВЛ,23A,Departed,116,116,116,D,D,Boeing 737-800
+2026-12-25,22:35,23:30,UT 375,UTAir,Syktyvkar,SCW,ВВЛ,15,Departed,61,61,61,A,A,Boeing 737
+2026-12-25,23:00,23:27,FV 6184,Rossiya,Saint-Petersburg,LED,ВВЛ,10,Departed,80,80,80,B,B,Sukhoi Superjet 100-95
+2026-12-25,23:15,01:42,NE 601,Nesma,Hurghada,HRG,МВЛ,25,Departed,77,77,77,B,B,Airbus A321 (Sharklets)
+2026-12-25,23:20,00:19,FZ 968,flydubai,Dubai,DXB,МВЛ,30,Departed,114-115,114,115,C,C,Boeing 737 MAX 8
+2026-12-25,23:25,23:32,DP 433,Pobeda,Perm,PEE,ВВЛ,12A,Departed,122,122,122,D,D,Boeing 737-800
+2026-12-25,23:30,00:01,DP 997,Pobeda,Samarkand,SKD,МВЛ,25A,Departed,132,132,132,D,D,Boeing 737-800
+2026-12-25,23:35,00:03,J2 806,AZAL Azerbaijan,Baku,GYD,МВЛ,28,Departed,9194,91,94,C,C,Airbus A319
+2026-12-25,23:35,00:28,NE 491,Nesma,Hurghada,HRG,МВЛ,26,Departed,"74,74-78",74,78,B,B,Airbus A320
+2026-12-25,23:40,00:10,DP 435,Pobeda,Ufa,UFA,ВВЛ,13A,Departed,122,122,122,D,D,Boeing 737-800
+2026-12-25,23:45,00:36,DP 413,Pobeda,Chelyabinsk,CEK,ВВЛ,14A,Departed,127-128,127,128,D,D,Boeing 737-800
+2026-12-25,23:50,00:15,DP 403,Pobeda,Ekaterinburg,SVX,ВВЛ,16A,Departed,127-128,127,128,D,D,Boeing 737-800
+2026-12-25,23:55,00:40,UT 559,UTAir,Makhachkala,MCX,ВВЛ,11,Departed,61,61,61,A,A,Boeing 737-800
