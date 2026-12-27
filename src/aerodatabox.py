@@ -654,6 +654,13 @@ def fetch_airport_day(api_key: str, airport: str, day: date,
     log.info("[%s] %s: в ответе %d записей, после разделения суток осталось %d",
              airport, day, raw_total, clean_total)
     LAST_PAYLOADS[airport] = payloads
+    # Стойки регистрации (Внуково): из этих же ответов, без новых запросов.
+    # Сбой здесь не должен ронять сбор рейсов.
+    try:
+        from src.checkin import save as _save_checkin
+        _save_checkin(airport, day, payloads)
+    except Exception as exc:
+        log.error("[%s] %s: стойки регистрации не сохранились: %s", airport, day, exc)
     # Плановую дату принудительно ставим day: чужие сутки уже отфильтрованы
     # по окнам, а дата в ответе API ненадёжна.
     rows = build_day_rows(airport, payloads, target_day=day)
