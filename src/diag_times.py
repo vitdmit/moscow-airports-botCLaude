@@ -70,7 +70,8 @@ def collect(key: str, airport: str, day: date, client: httpx.Client) -> list[dic
                    "quality": _quality(dep, it),
                    "is_cargo": "1" if it.get("isCargo") else "0",
                    "terminal": str(dep.get("terminal") or ""),
-                   "gate": str(dep.get("gate") or "")}
+                   "gate": str(dep.get("gate") or ""),
+                   "check_in_desk": str(dep.get("checkInDesk") or "")}
             for fld in TIME_FIELDS:
                 row[fld] = _local(dep, fld)
             rows.append(row)
@@ -100,7 +101,7 @@ def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     path = OUT_DIR / ("times_%s.csv" % day.isoformat())
     cols = ["airport", "day", "number", "status", "quality", "is_cargo",
-            "terminal", "gate"] + list(TIME_FIELDS)
+            "terminal", "gate", "check_in_desk"] + list(TIME_FIELDS)
     with path.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols, delimiter=";")
         w.writeheader()
