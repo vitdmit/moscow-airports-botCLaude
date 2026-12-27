@@ -520,6 +520,10 @@ def render_html(facts: dict, analysis: dict) -> tuple[str, str, str]:
                      False))
     p.append(metric_table(rows, "Зона и терминал", show_delta))
 
+    from src.checkin_section import section
+    p.append(section(days[0], days[-1], days[0] - timedelta(days=7),
+                     days[0] - timedelta(days=1), "Прошлая<br>неделя"))
+
     p.append("<h2>По суткам</h2>")
     h = ['<table><tr><th class="l">Дата</th><th>Запланировано</th>'
          '<th>Отменено</th><th>Отменено, %</th><th>Вылетело</th>'
