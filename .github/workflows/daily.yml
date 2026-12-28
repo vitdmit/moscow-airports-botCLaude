@@ -156,7 +156,6 @@ jobs:
           to: vdmitriev@gkvinegret.ru,rahmetov@gkvinegret.ru,kkashirina@gkvinegret.ru,apan@gkvinegret.ru,ffilippov@gkvinegret.ru,erumyantseva@gkvinegret.ru
           subject: ${{ steps.ops.outputs.subject }}
           html_body: file:///tmp/ops_body.html
-          convert_markdown: false
 
       - name: Пауза между письмами
         if: ${{ !cancelled() && env.SMTP_HOST != '' && env.SMTP_PASSWORD != '' && steps.month.outputs.send == 'true' }}
@@ -175,7 +174,6 @@ jobs:
           to: vdmitriev@gkvinegret.ru,rahmetov@gkvinegret.ru,kkashirina@gkvinegret.ru,apan@gkvinegret.ru,ffilippov@gkvinegret.ru,erumyantseva@gkvinegret.ru
           subject: ${{ steps.month.outputs.subject }}
           html_body: file:///tmp/ops_month_body.html
-          convert_markdown: false
 
       # С 01.11.2026 облачная задача Claude перестала присылать снимки табло, и
       # это две недели никто не видел: сбор молча уходил на AeroDataBox.
