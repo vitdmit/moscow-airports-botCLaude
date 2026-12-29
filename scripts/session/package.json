@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@session.js/bun-network": "1.0.15",
+    "@session.js/client": "0.0.57"
+  }
+}
