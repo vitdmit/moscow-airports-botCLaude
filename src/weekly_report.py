@@ -567,7 +567,7 @@ def render_html(facts: dict, analysis: dict) -> tuple[str, str, str]:
     subject = ("Вылеты за неделю %s: отменено %s%%, задержано от часа %s%%"
                % (period(days), num(tot["cpct"]), num(tot["dpct"])))
     body = ('<div style="font-family:Segoe UI,Arial,sans-serif;font-size:13px;'
-            'color:#1a1a1a"><p>Вылеты из Шереметьева, Внукова и Домодедова '
+            'color:#1a1a1a"><p>Вылеты из аэропортов Шереметьево, Внуково и Домодедово '
             'за %s.</p><p>%s</p><p>Дашборд в приложенном PDF.</p></div>'
             % (period(days), analysis["intro"]))
     check_slop(html + " " + body + " " + subject)
